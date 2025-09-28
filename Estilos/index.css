@@ -1,0 +1,20 @@
+.logo{
+    width: 44px;
+    height: 44px;
+}
+
+.a{
+    margin-top: 10px;
+}
+
+.img1{
+    max-width: 200px;
+    max-height: 200px;
+}
+body{
+    background-color: rgb(158, 219, 100);
+}
+
+.ft{
+    background-color: aqua;
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>index</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="../Estilos/juegos.css">
+</head>
+<body>
+<section id="inicio">
+    <nav class="navbar navbar-expand-sm bg-success navbar-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="Paginas/administrador.html">
+              <img src="../Imagenes/Logo.png" alt="Logo" class="rounded-pill logo"> 
+             </a>
+            <ul class="navbar-nav">
+                 <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="registro.html">Registro</a>
+                </li>
+                <li class="nav-item">
+                 <a class="nav-link" href="buscarEncuentros.html">Busqueda</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</section>
+
+<section>
+    <h1 class="text-center">Look and Find</h1>
+    <p class="h3 text-center">Esto es un pequeño minijuego en el que deberas encontrar a los 3 futbolistas más populares</p>
+</section>
+<section>
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="a1" onclick="coordenadas(`a1`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="a2" onclick="coordenadas(`a2`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png"" class="tamañoI" id="a3" onclick="coordenadas(`a3`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="a4" onclick="coordenadas(`a4`)">
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="b1" onclick="coordenadas(`b1`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="b2" onclick="coordenadas(`b2`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="b3" onclick="coordenadas(`b3`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="b4" onclick="coordenadas(`b4`)">
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="c1" onclick="coordenadas(`c1`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="c2" onclick="coordenadas(`c2`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="c3" onclick="coordenadas(`c3`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="c4" onclick="coordenadas(`c4`)">
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="d1" onclick="coordenadas(`d1`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="d2" onclick="coordenadas(`d2`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="d3" onclick="coordenadas(`d3`)">
+            </div>
+
+            <div class="col-sm-3">
+                <img src="../Imagenes/found.png" class="tamañoI" id="d4" onclick="coordenadas(`d4`)">
+            </div>
+            <div>
+                <label class="h4 text-primary">Goles Fallidos</label> <!--Intentos fallidos-->
+                <label id="dF"></label>
+            </div>
+            <div>
+                <label class="h4 text-primary">Futbolistas Encontrados</label>
+                <label id="bE"></label>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+</body>
+<footer class="bg-dark text-white text-center py-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-4">
+                <h5>Acerca de</h5>
+                <p>no se que poner aqui</p>
+            </div>
+            <div class="col-sm-4">
+                <h5>Enlaces útiles</h5>
+                <ul class="list-unstyled ">
+                <li>
+                    <a href="../index.html" class="text-white text-decoration-none">Inicio</a>
+                </li>
+                <li>
+                    <a href="Paginas/buscarEncuentros.html" class="text-white text-decoration-none">Busqueda</a>
+                </li>
+                </ul>
+            </div>
+            <div class="col-sm-4">
+                <h5>Contacto</h5>
+                <p>Gmail: castrillonsantiago2017@gmail.com</p>
+                <p>Tel: +57 323 5416 819</p>
+            </div>
+            </div>
+            <div class="text-center py-3 border-top">
+            © 2025 Lo logre :D
+            </div>
+        </div>
+    </div>
+</footer>
+</html>

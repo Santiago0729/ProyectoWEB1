@@ -1,0 +1,17 @@
+.logo{
+    width: 44px;
+    height: 44px;
+}
+
+body{
+    background-image:  image-set("../Imagenes/fondoPJ.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.tamañoI{
+    width: 220px;
+    height: 220px;
+    margin-bottom: 10px;
+}
